@@ -1,0 +1,25 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Composer JSON schema (local subset)",
+  "type": "object",
+  "properties": {
+    "name": { "type": "string" },
+    "description": { "type": "string" },
+    "type": { "type": "string" },
+    "require": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
+    "autoload": {
+      "type": "object",
+      "properties": {
+        "psr-4": {
+          "type": "object",
+          "additionalProperties": { "type": "string" }
+        }
+      }
+    },
+    "scripts": { "type": "object" }
+  },
+  "additionalProperties": true
+}

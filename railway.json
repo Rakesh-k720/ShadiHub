@@ -1,0 +1,8 @@
+{
+  "build": {
+    "nixpacks": true
+  },
+  "deploy": {
+    "startCommand": "node websocket-server.js"
+  }
+}
